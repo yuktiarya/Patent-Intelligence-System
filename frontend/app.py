@@ -6,6 +6,7 @@ import os
 import requests
 import pandas as pd
 import streamlit as st
+from streamlit.errors import StreamlitSecretNotFoundError
 
 
 # Configure the dashboard page.
@@ -15,9 +16,15 @@ st.set_page_config(
     layout="wide"
 )
 
-API_URL = os.getenv(
-    "BACKEND_URL",
-    "http://127.0.0.1:8000"
+try:
+    BACKEND_URL = st.secrets.get("BACKEND_URL")
+except StreamlitSecretNotFoundError:
+    BACKEND_URL = None
+
+API_URL = (
+    BACKEND_URL
+    or os.getenv("BACKEND_URL")
+    or "http://127.0.0.1:8000"
 ).rstrip("/")
 
 
@@ -193,7 +200,7 @@ with tab2:
 
                     st.dataframe(
                         similarity_df,
-                        use_container_width=True,
+                        width="stretch",
                         hide_index=True
                     )
 
@@ -259,7 +266,7 @@ with tab3:
 
                 st.dataframe(
                     cpc_df,
-                    use_container_width=True,
+                    width="stretch",
                     hide_index=True
                 )
 
@@ -346,7 +353,7 @@ with tab4:
 
                 st.dataframe(
                     top_inventors_df,
-                    use_container_width=True,
+                    width="stretch",
                     hide_index=True
                 )
 
@@ -376,7 +383,7 @@ with tab4:
 
                 st.dataframe(
                     top_countries_df,
-                    use_container_width=True,
+                    width="stretch",
                     hide_index=True
                 )
 
@@ -406,7 +413,7 @@ with tab4:
 
                 st.dataframe(
                     top_cities_df,
-                    use_container_width=True,
+                    width="stretch",
                     hide_index=True
                 )
 
