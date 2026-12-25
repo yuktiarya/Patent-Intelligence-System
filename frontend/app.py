@@ -6,7 +6,9 @@ import os
 import requests
 import pandas as pd
 import streamlit as st
+from requests.adapters import HTTPAdapter
 from streamlit.errors import StreamlitSecretNotFoundError
+from urllib3.util.retry import Retry
 
 
 # Configure the dashboard page.
@@ -27,6 +29,20 @@ API_URL = (
     or "http://127.0.0.1:8000"
 ).rstrip("/")
 
+retry_strategy = Retry(
+    total=3,
+    backoff_factor=2,
+    status_forcelist=[502, 503, 504],
+    allowed_methods=frozenset(["GET", "POST"]),
+    raise_on_status=False
+)
+
+api_session = requests.Session()
+api_session.mount(
+    "https://",
+    HTTPAdapter(max_retries=retry_strategy)
+)
+
 
 # This function sends requests to the FastAPI backend.
 def call_api(endpoint, method="GET", payload=None):
@@ -35,13 +51,13 @@ def call_api(endpoint, method="GET", payload=None):
         url = f"{API_URL}{endpoint}"
 
         if method == "POST":
-            response = requests.post(
+            response = api_session.post(
                 url,
                 json=payload,
                 timeout=60
             )
         else:
-            response = requests.get(
+            response = api_session.get(
                 url,
                 timeout=60
             )
