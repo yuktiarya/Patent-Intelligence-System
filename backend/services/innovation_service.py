@@ -75,7 +75,10 @@ def get_innovation_landscape(top_k=10):
             f"Patent dataset not found: {DATA_PATH}"
         )
 
-    df = pd.read_csv(DATA_PATH)
+    df = pd.read_csv(
+        DATA_PATH,
+        usecols=["application_number", "inventor_list"]
+    )
 
     required_columns = ["application_number", "inventor_list"]
 
