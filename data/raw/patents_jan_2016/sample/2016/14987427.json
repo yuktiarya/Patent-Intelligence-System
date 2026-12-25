@@ -1,0 +1,46 @@
+{
+    "application_number": "14987427",
+    "publication_number": "US20170188899A1-20170706",
+    "title": "Device to Collect Raman Photons for Non-Invasive Glucose Detector",
+    "decision": "PENDING",
+    "date_produced": "20170621",
+    "date_published": "20170706",
+    "main_cpc_label": "A61B51455",
+    "cpc_labels": [
+        "A61B51455",
+        "G01N2165",
+        "A61B514532",
+        "A61B56826"
+    ],
+    "main_ipcr_label": "A61B51455",
+    "ipcr_labels": [
+        "A61B51455",
+        "A61B5145",
+        "A61B500",
+        "G01N2165"
+    ],
+    "patent_number": "None",
+    "filing_date": "20160104",
+    "patent_issue_date": "",
+    "abandon_date": "",
+    "uspc_class": "600",
+    "uspc_subclass": "316000",
+    "examiner_id": "70437.0",
+    "examiner_name_last": "PENG",
+    "examiner_name_first": "CHARLIE",
+    "examiner_name_middle": "",
+    "inventor_list": [
+        {
+            "inventor_name_last": "Ni",
+            "inventor_name_first": "Xuan Zhong",
+            "inventor_city": "Santa Rosa",
+            "inventor_state": "CA",
+            "inventor_country": "US"
+        }
+    ],
+    "abstract": "The present invention relates to a device which uses optical fibers to form a tube hat for a finger tip to collect all Raman photons.",
+    "claims": "1. A Raman photon collecting device using optical fibers with ends of fibers forming a tube hat for a finger tip.",
+    "background": "<SOH> BACKGROUND OF THE INVENTION <EOH>In Raman scattering the photons were scattered inelastically, resulting the light of the scatted photons in all direction. This is one reason to cause the weak Raman signals. Trying to collect all scattered Raman photons will increase the strength of the Raman signals. U.S. Pat. No. 8,355,767 B2 (Hunter et al.) filed on Apr. 27, 2006, disclosed a Raman spectroscopy for non-invasive glucose measurements which use a side-looking parabolic mirror to collect Raman light. None of the prior art methods used multiple optical fibers surround a finger tip.",
+    "summary": "<SOH> SUMMARY OF THE INVENTION <EOH>The present invention relates to a device which uses optical fibers to form a tube hat for a finger tip to collect all Raman photons. To perform accurate measurements of glucose requires improvements in the signal to noise ratio due to the Weak Raman signals. By using optical fibers forming a tube hat for the finger tip under detecting it will increase the number of optical fibers used for collecting Raman photons and will substantially improve the signal to noise ratio.",
+    "full_description": "BACKGROUND OF THE INVENTION In Raman scattering the photons were scattered inelastically, resulting the light of the scatted photons in all direction. This is one reason to cause the weak Raman signals. Trying to collect all scattered Raman photons will increase the strength of the Raman signals. U.S. Pat. No. 8,355,767 B2 (Hunter et al.) filed on Apr. 27, 2006, disclosed a Raman spectroscopy for non-invasive glucose measurements which use a side-looking parabolic mirror to collect Raman light. None of the prior art methods used multiple optical fibers surround a finger tip. SUMMARY OF THE INVENTION The present invention relates to a device which uses optical fibers to form a tube hat for a finger tip to collect all Raman photons. To perform accurate measurements of glucose requires improvements in the signal to noise ratio due to the Weak Raman signals. By using optical fibers forming a tube hat for the finger tip under detecting it will increase the number of optical fibers used for collecting Raman photons and will substantially improve the signal to noise ratio. BRIEF DESCRIPTION OF THE DRAWINGS FIG. 1 is a schematic illustration of a light delivery and collection device in accordance with a preferred embodiment of the invention. DETAILED DESCRIPTION OF THE INVENTION Raman photons were collected by a device using optical fibers to form a tube hat of a finger tip. The device shown in FIG. 1 used a light source 1 as the Raman excitation source. The scattered Raman photons from the finger tip 4 were collected by the optical fiber bundle 2 leading to the spectrometer entrance slit 3."
+}

@@ -1,0 +1,189 @@
+{
+    "application_number": "14905279",
+    "publication_number": "US20160161538A1-20160609",
+    "title": "METHOD FOR TESTING DYNAMIC MODEL PARAMETERS OF WIND POWER PLANT",
+    "decision": "ACCEPTED",
+    "date_produced": "20160525",
+    "date_published": "20160609",
+    "main_cpc_label": "G01R211331",
+    "cpc_labels": [
+        "G01R211331",
+        "G01R21003"
+    ],
+    "main_ipcr_label": "G01R21133",
+    "ipcr_labels": [
+        "G01R21133",
+        "G01R2100"
+    ],
+    "patent_number": "9903896",
+    "filing_date": "20160114",
+    "patent_issue_date": "20180227",
+    "abandon_date": "",
+    "uspc_class": "324",
+    "uspc_subclass": "113000",
+    "examiner_id": "63330.0",
+    "examiner_name_last": "HAWKINS",
+    "examiner_name_first": "DOMINIC",
+    "examiner_name_middle": "",
+    "inventor_list": [
+        {
+            "inventor_name_last": "WANG",
+            "inventor_name_first": "NINGBO",
+            "inventor_city": "LANZHOU, GANSU PROVINCE",
+            "inventor_state": "",
+            "inventor_country": "CN"
+        },
+        {
+            "inventor_name_last": "LU",
+            "inventor_name_first": "LIANG",
+            "inventor_city": "LANZHOU, GANSU PROVINCE",
+            "inventor_state": "",
+            "inventor_country": "CN"
+        },
+        {
+            "inventor_name_last": "WANG",
+            "inventor_name_first": "DUO",
+            "inventor_city": "LANZHOU, GANSU PROVINCE",
+            "inventor_state": "",
+            "inventor_country": "CN"
+        },
+        {
+            "inventor_name_last": "ZHOU",
+            "inventor_name_first": "SHIYUAN",
+            "inventor_city": "LANZHOU, GANSU PROVINCE",
+            "inventor_state": "",
+            "inventor_country": "CN"
+        },
+        {
+            "inventor_name_last": "ZHANG",
+            "inventor_name_first": "YUHONG",
+            "inventor_city": "LANZHOU, GANSU PROVINCE",
+            "inventor_state": "",
+            "inventor_country": "CN"
+        },
+        {
+            "inventor_name_last": "DING",
+            "inventor_name_first": "KUN",
+            "inventor_city": "LANZHOU, GANSU PROVINCE",
+            "inventor_state": "",
+            "inventor_country": "CN"
+        },
+        {
+            "inventor_name_last": "JIN",
+            "inventor_name_first": "DAN",
+            "inventor_city": "LANZHOU, GANSU PROVINCE",
+            "inventor_state": "",
+            "inventor_country": "CN"
+        },
+        {
+            "inventor_name_last": "ZHAO",
+            "inventor_name_first": "LONG",
+            "inventor_city": "LANZHOU, GANSU PROVINCE",
+            "inventor_state": "",
+            "inventor_country": "CN"
+        },
+        {
+            "inventor_name_last": "HE",
+            "inventor_name_first": "SHIEN",
+            "inventor_city": "LANZHOU, GANSU PROVINCE",
+            "inventor_state": "",
+            "inventor_country": "CN"
+        },
+        {
+            "inventor_name_last": "HAN",
+            "inventor_name_first": "XUSHAN",
+            "inventor_city": "LANZHOU, GANSU PROVINCE",
+            "inventor_state": "",
+            "inventor_country": "CN"
+        },
+        {
+            "inventor_name_last": "MA",
+            "inventor_name_first": "YANHONG",
+            "inventor_city": "LANZHOU, GANSU PROVINCE",
+            "inventor_state": "",
+            "inventor_country": "CN"
+        },
+        {
+            "inventor_name_last": "ZHOU",
+            "inventor_name_first": "QIANG",
+            "inventor_city": "LANZHOU, GANSU PROVINCE",
+            "inventor_state": "",
+            "inventor_country": "CN"
+        },
+        {
+            "inventor_name_last": "WANG",
+            "inventor_name_first": "DINGMEI",
+            "inventor_city": "LANZHOU, GANSU PROVINCE",
+            "inventor_state": "",
+            "inventor_country": "CN"
+        },
+        {
+            "inventor_name_last": "XU",
+            "inventor_name_first": "HONGQUAN",
+            "inventor_city": "LANZHOU, GANSU PROVINCE",
+            "inventor_state": "",
+            "inventor_country": "CN"
+        },
+        {
+            "inventor_name_last": "LIU",
+            "inventor_name_first": "GUANGTU",
+            "inventor_city": "LANZHOU, GANSU PROVINCE",
+            "inventor_state": "",
+            "inventor_country": "CN"
+        },
+        {
+            "inventor_name_last": "WANG",
+            "inventor_name_first": "XIAOYONG",
+            "inventor_city": "LANZHOU, GANSU PROVINCE",
+            "inventor_state": "",
+            "inventor_country": "CN"
+        },
+        {
+            "inventor_name_last": "LI",
+            "inventor_name_first": "JIN",
+            "inventor_city": "LANZHOU, GANSU PROVINCE",
+            "inventor_state": "",
+            "inventor_country": "CN"
+        },
+        {
+            "inventor_name_last": "MA",
+            "inventor_name_first": "MING",
+            "inventor_city": "LANZHOU, GANSU PROVINCE",
+            "inventor_state": "",
+            "inventor_country": "CN"
+        },
+        {
+            "inventor_name_last": "ZHANG",
+            "inventor_name_first": "JINPING",
+            "inventor_city": "LANZHOU, GANSU PROVINCE",
+            "inventor_state": "",
+            "inventor_country": "CN"
+        },
+        {
+            "inventor_name_last": "HUANG",
+            "inventor_name_first": "RONG",
+            "inventor_city": "LANZHOU, GANSU PROVINCE",
+            "inventor_state": "",
+            "inventor_country": "CN"
+        },
+        {
+            "inventor_name_last": "LV",
+            "inventor_name_first": "QINGQUAN",
+            "inventor_city": "LANZHOU, GANSU PROVINCE",
+            "inventor_state": "",
+            "inventor_country": "CN"
+        },
+        {
+            "inventor_name_last": "ZHANG",
+            "inventor_name_first": "JIANMEI",
+            "inventor_city": "LANZHOU, GANSU PROVINCE",
+            "inventor_state": "",
+            "inventor_country": "CN"
+        }
+    ],
+    "abstract": "The present invention discloses a testing method for dynamic model parameters of a wind power plant, wherein under testing conditions including stable running of wind turbine generators and reactive-load compensation equipment, stable wind speed between a cut-in wind speed and a rated wind speed, and the wind power plant output smaller than a rated output, finishes a wind speed transient disturbance test, a wind power plant unit tripping and inputting disturbance test, a wind power plant power change test, a disturbance test for reactive-load compensation equipment of the wind power plant, a tripping disturbance test for hydroelectric power plant and thermal power plant near the wind power plant and a manual single-phase ground short circuit test at the outgoing line part of the wind power plant, and records running curves of the wind power plant under each condition to finish the parameter test. The present invention realizes the advantage of providing precise measurement data for the stability analysis of an electric power system and the production dispatching of a power grid.",
+    "claims": "1. A testing method for dynamic model parameters of a wind power plant is characterized by comprising the following steps: testing conditions include stable running of wind turbine generators and reactive-load compensation equipment, stable wind speed between a cut-in wind speed and a rated wind speed, and the wind power plant output smaller than a rated output; step 1, under the stable grid access running condition of the wind power plant, recording running curves of the wind power plant, more specifically, recording the curves of the situation changes of the active power and reactive power of the wind power plant, the active power and reactive power of each feeder line, the output voltage and current of wind turbine generators, the voltage and current of the alternating current side and direct current side of a transducer, and the pitch angles of the wind turbine generators; step 2, under the stable grid access running condition of the wind power plant, removing all the wind turbine generators on one feeder line, communicating all the wind turbine generators on said feeder line after the power of the wind power plant stabilizes, recording the running curves of the wind power plant, more specifically, recording the curves of the situation changes of the active power and reactive power of the wind power plant, the active power and reactive power of each feeder line, the output voltage and current of the wind turbine generators, the voltage and current of the alternating current side and direct current side of the transducer, and the pitch angles of the wind turbine generators; step 3, under the stable grid access running condition of the wind power plant, inputting a wind power plant monitoring system to a power closed loop, firstly, carrying out a given active power signal step on the monitoring system, more specifically, performing a lower step test for a given power value, then performing an upper step test for the given power value after the power of the wind power plant stabilizes; secondly, recording the running curves of the wind power plant, more specifically, recording the curves of the situation changes of the active power and reactive power of the wind power plant, the active power and reactive power of each feeder line, the output voltage and current of the wind turbine generators, the voltage and current of the alternating current side and direct current side of the transducer, and the pitch angles of the wind turbine generators; step 4, under the stable grid access running condition of the wind power plant, disturbing the reactive-load compensation equipment in the wind power plant, and then recording the running curves of the wind power plant, more specifically, recording the curves of the situation changes of the active power and reactive power of the wind power plant, the active power and reactive power of each feeder line, the output voltage and current of the wind turbine generators, the voltage and current of the alternating current side and direct current side of the transducer, and the pitch angles of the wind turbine generators; step 5, under the stable grid access running condition of the wind power plant, switching the wind turbine generators to hydroelectric generating units or thermal power generating units near the wind power plant, and then recording the running curves of the wind power plant, more specifically, recording the curves of the situation changes of the active power and reactive power of the wind power plant, the active power and reactive power of each feeder line, the output voltage and current of the wind turbine generators, the voltage and current of the alternating current side and direct current side of the transducer, and the pitch angles of the wind turbine generators; step 6, under the stable grid access running condition of the wind power plant, carrying out single-phase ground short circuit on a lead at the output end of the wind power plant, and then recording the running curves of the wind power plant, more specifically, recording the curves of the situation changes of the active power and reactive power of the wind power plant, the active power and reactive power of each feeder line, the output voltage and current of the wind turbine generators, the voltage and current of the alternating current side and direct current side of the transducer, and the pitch angles of the wind turbine generators; step 7, comparing the running curves of the wind power plant recorded in the step 1 with that in the step 6 to finish the test for the dynamic model parameters of the wind power plant.",
+    "background": "<SOH> BACKGROUND TECHNOLOGY <EOH>Most of the large wind power bases constructed after the wind power of China enters a scale development stage are located at three north areas (northwest, northeast and north China), and generally, the large wind power bases are far away from a load center, and the electric power needs to be conveyed to the load center for utilization through long distance and high voltage. The wind power output of the large wind power bases would fluctuate in a great range along with wind resource due to the intermittence, randomness and fluctuation of the wind resource, further leading to the fluctuation of the charging power of a transmission network and bringing a series of problems to the running safety of a power grid. Therefore, it is necessary to build models for wind turbine generators and a wind power plant and test model parameters to provide a precise calculation basis for the stability analysis of an electric power system and the production dispatching of the power grid and provide basic data for the development of grid access or new operation control technology for the wind turbine generators and wind power plant. However, there is no testing method capable of precisely providing measured data for dynamic model parameters of the wind power plants.",
+    "summary": "<SOH> SUMMARY OF THE INVENTION <EOH>The present invention is aimed to provide a testing method for dynamic model parameters of a wind power plant according to said problems to realize the advantage of providing precise measured data for the stability analysis of an electric power system and the production dispatching of a power grid. In order to achieve said purpose, the present invention proposes a technical solution, i.e. a testing method for dynamic model parameters of the wind power plant comprising the following steps: Testing conditions include stable running of wind turbine generators and reactive-load compensation equipment, stable wind speed between a cut-in wind speed and a rated wind speed, and the wind power plant output smaller than a rated output; Step 1, under the stable grid access running condition of the wind power plant, recording running curves of the wind power plant, more specifically, recording the curves of the situation changes of the active power and reactive power of the wind power plant, the active power and reactive power of each feeder line, the output voltage and current of wind turbine generators, the voltage and current of the alternating current side and direct current side of a transducer, and the pitch angles of the wind turbine generators; Step 2, under the stable grid access running condition of the wind power plant, removing all the wind turbine generators on one feeder line, communicating all the wind turbine generators on said feeder line after the power of the wind power plant stabilizes, recording the running curves of the wind power plant, more specifically, recording the curves of the situation changes of the active power and reactive power of the wind power plant, the active power and reactive power of each feeder line, the output voltage and current of the wind turbine generators, the voltage and current of the alternating current side and direct current side of the transducer, and the pitch angles of the wind turbine generators; Step 3, under the stable grid access running condition of the wind power plant, inputting a wind power plant monitoring system to a power closed loop, firstly, carrying out a given active power signal step on the monitoring system, more specifically, performing a lower step test for a given power value, then performing an upper step test for the given power value after the power of the wind power plant stabilizes; secondly, recording the running curves of the wind power plant, more specifically, recording the curves of the situation changes of the active power and reactive power of the wind power plant, the active power and reactive power of each feeder line, the output voltage and current of the wind turbine generators, the voltage and current of the alternating current side and direct current side of the transducer, and the pitch angles of the wind turbine generators; Step 4, under the stable grid access running condition of the wind power plant, disturbing the reactive-load compensation equipment in the wind power plant, and then recording the running curves of the wind power plant, more specifically, recording the curves of the situation changes of the active power and reactive power of the wind power plant, the active power and reactive power of each feeder line, the output voltage and current of the wind turbine generators, the voltage and current of the alternating current side and direct current side of the transducer, and the pitch angles of the wind turbine generators; Step 5, under the stable grid access running condition of the wind power plant, switching the wind turbine generators to hydroelectric generating units or thermal power generating units near the wind power plant, and then recording the running curves of the wind power plant, more specifically, recording the curves of the situation changes of the active power and reactive power of the wind power plant, the active power and reactive power of each feeder line, the output voltage and current of the wind turbine generators, the voltage and current of the alternating current side and direct current side of the transducer, and the pitch angles of the wind turbine generators; Step 6, under the stable grid access running condition of the wind power plant, carrying out single-phase ground short circuit on a lead at the output end of the wind power plant, and then recording the running curves of the wind power plant, more specifically, recording the curves of the situation changes of the active power and reactive power of the wind power plant, the active power and reactive power of each feeder line, the output voltage and current of the wind turbine generators, the voltage and current of the alternating current side and direct current side of the transducer, and the pitch angles of the wind turbine generators; Step 7, comparing the running curves of the wind power plant recorded in step 1 with that in step 6 to finish the test for the dynamic model parameters of the wind power plant. The technical solution of the present invention has the following beneficial effect: Under special conditions, the running curves of the wind power plant under different parameter changes are recorded through simulating each parameter in the dynamic model of the wind power plant so as to provide precise measurement data for the stability analysis of the electric power system and the production dispatching of the power grid. The technical solution of the present invention will be further described in detail by means of embodiments with reference to the attached drawings.",
+    "full_description": "TECHNICAL FIELD The present invention is related to the field of electricity generation of a wind power plant, specifically a testing method for dynamic model parameters of a wind power plant. BACKGROUND TECHNOLOGY Most of the large wind power bases constructed after the wind power of China enters a scale development stage are located at three north areas (northwest, northeast and north China), and generally, the large wind power bases are far away from a load center, and the electric power needs to be conveyed to the load center for utilization through long distance and high voltage. The wind power output of the large wind power bases would fluctuate in a great range along with wind resource due to the intermittence, randomness and fluctuation of the wind resource, further leading to the fluctuation of the charging power of a transmission network and bringing a series of problems to the running safety of a power grid. Therefore, it is necessary to build models for wind turbine generators and a wind power plant and test model parameters to provide a precise calculation basis for the stability analysis of an electric power system and the production dispatching of the power grid and provide basic data for the development of grid access or new operation control technology for the wind turbine generators and wind power plant. However, there is no testing method capable of precisely providing measured data for dynamic model parameters of the wind power plants. SUMMARY OF THE INVENTION The present invention is aimed to provide a testing method for dynamic model parameters of a wind power plant according to said problems to realize the advantage of providing precise measured data for the stability analysis of an electric power system and the production dispatching of a power grid. In order to achieve said purpose, the present invention proposes a technical solution, i.e. a testing method for dynamic model parameters of the wind power plant comprising the following steps: Testing conditions include stable running of wind turbine generators and reactive-load compensation equipment, stable wind speed between a cut-in wind speed and a rated wind speed, and the wind power plant output smaller than a rated output; Step 1, under the stable grid access running condition of the wind power plant, recording running curves of the wind power plant, more specifically, recording the curves of the situation changes of the active power and reactive power of the wind power plant, the active power and reactive power of each feeder line, the output voltage and current of wind turbine generators, the voltage and current of the alternating current side and direct current side of a transducer, and the pitch angles of the wind turbine generators; Step 2, under the stable grid access running condition of the wind power plant, removing all the wind turbine generators on one feeder line, communicating all the wind turbine generators on said feeder line after the power of the wind power plant stabilizes, recording the running curves of the wind power plant, more specifically, recording the curves of the situation changes of the active power and reactive power of the wind power plant, the active power and reactive power of each feeder line, the output voltage and current of the wind turbine generators, the voltage and current of the alternating current side and direct current side of the transducer, and the pitch angles of the wind turbine generators; Step 3, under the stable grid access running condition of the wind power plant, inputting a wind power plant monitoring system to a power closed loop, firstly, carrying out a given active power signal step on the monitoring system, more specifically, performing a lower step test for a given power value, then performing an upper step test for the given power value after the power of the wind power plant stabilizes; secondly, recording the running curves of the wind power plant, more specifically, recording the curves of the situation changes of the active power and reactive power of the wind power plant, the active power and reactive power of each feeder line, the output voltage and current of the wind turbine generators, the voltage and current of the alternating current side and direct current side of the transducer, and the pitch angles of the wind turbine generators; Step 4, under the stable grid access running condition of the wind power plant, disturbing the reactive-load compensation equipment in the wind power plant, and then recording the running curves of the wind power plant, more specifically, recording the curves of the situation changes of the active power and reactive power of the wind power plant, the active power and reactive power of each feeder line, the output voltage and current of the wind turbine generators, the voltage and current of the alternating current side and direct current side of the transducer, and the pitch angles of the wind turbine generators; Step 5, under the stable grid access running condition of the wind power plant, switching the wind turbine generators to hydroelectric generating units or thermal power generating units near the wind power plant, and then recording the running curves of the wind power plant, more specifically, recording the curves of the situation changes of the active power and reactive power of the wind power plant, the active power and reactive power of each feeder line, the output voltage and current of the wind turbine generators, the voltage and current of the alternating current side and direct current side of the transducer, and the pitch angles of the wind turbine generators; Step 6, under the stable grid access running condition of the wind power plant, carrying out single-phase ground short circuit on a lead at the output end of the wind power plant, and then recording the running curves of the wind power plant, more specifically, recording the curves of the situation changes of the active power and reactive power of the wind power plant, the active power and reactive power of each feeder line, the output voltage and current of the wind turbine generators, the voltage and current of the alternating current side and direct current side of the transducer, and the pitch angles of the wind turbine generators; Step 7, comparing the running curves of the wind power plant recorded in step 1 with that in step 6 to finish the test for the dynamic model parameters of the wind power plant. The technical solution of the present invention has the following beneficial effect: Under special conditions, the running curves of the wind power plant under different parameter changes are recorded through simulating each parameter in the dynamic model of the wind power plant so as to provide precise measurement data for the stability analysis of the electric power system and the production dispatching of the power grid. The technical solution of the present invention will be further described in detail by means of embodiments with reference to the attached drawings. BRIEF DESCRIPTION OF THE DRAWINGS FIG. 1 is the flow chart of a testing method for dynamic model parameters of a wind power plant according to an embodiment of the present invention. DETAILED EMBODIMENTS OF THE INVENTION A preferred embodiment of the present invention will be described below with reference to the attached drawing, it should be understood that the preferred embodiment is only used for explaining the present invention but not used for limiting the present invention. As shown in FIG. 1, a testing method for dynamic model parameters of a wind power plant comprises the following steps: Testing conditions include stable running of wind turbine generators and reactive-load compensation equipment, stable wind speed between a cut-in wind speed and a rated wind speed, and the wind power plant output smaller than a rated output; Step 101, under the stable grid access running condition of the wind power plant, recording running curves of the wind power plant, more specifically, recording the curves of the situation changes of the active power and reactive power of the wind power plant, the active power and reactive power of each feeder line, the output voltage and current of wind turbine generators, the voltage and current of the alternating current side and direct current side of a transducer, and the pitch angles of the wind turbine generators; Step 102, under the stable grid access running condition of the wind power plant, removing all the wind turbine generators on one feeder line, communicating all the wind turbine generators on said feeder line after the power of the wind power plant stabilizes, recording the running curves of the wind power plant, more specifically, recording the curves of the situation changes of the active power and reactive power of the wind power plant, the active power and reactive power of each feeder line, the output voltage and current of the wind turbine generators, the voltage and current of the alternating current side and direct current side of the transducer, and the pitch angles of the wind turbine generators; Step 103, under the stable grid access running condition of the wind power plant, inputting a wind power plant monitoring system to a power closed loop, firstly, carrying out a given active power signal step on the monitoring system, more specifically, performing a lower step test for a given power value, then performing an upper step test for the given power value after the power of the wind power plant stabilize; secondly, recording the running curves of the wind power plant, more specifically, recording the curves of the situation changes of the active power and reactive power of the wind power plant, the active power and reactive power of each feeder line, the output voltage and current of the wind turbine generators, the voltage and current of the alternating current side and direct current side of the transducer, and the pitch angles of the wind turbine generators; Step 104, under the stable grid access running condition of the wind power plant, disturbing the reactive-load compensation equipment in the wind power plant, and then recording the running curves of the wind power plant, more specifically, recording the curves of the situation changes of the active power and reactive power of the wind power plant, the active power and reactive power of each feeder line, the output voltage and current of the wind turbine generators, the voltage and current of the alternating current side and direct current side of the transducer, and the pitch angles of the wind turbine generators; Step 105, under the stable grid access running condition of the wind power plant, switching the wind turbine generators to hydroelectric generating units or thermal power generating units near the wind power plant, and then recording the running curves of the wind power plant, more specifically, recording the curves of the situation changes of the active power and reactive power of the wind power plant, the active power and reactive power of each feeder line, the output voltage and current of the wind turbine generators, the voltage and current of the alternating current side and direct current side of the transducer, and the pitch angles of the wind turbine generators; Step 106, under the stable grid access running condition of the wind power plant, carrying out single-phase ground short circuit on a lead at the output end of the wind power plant, and then recording the running curves of the wind power plant, more specifically, recording the curves of the situation changes of the active power and reactive power of the wind power plant, the active power and reactive power of each feeder line, the output voltage and current of the wind turbine generators, the voltage and current of the alternating current side and direct current side of the transducer, and the pitch angles of the wind turbine generators; Step 107, comparing the running condition curves of the wind power plant recorded in the step 1 with that in the step 6 to finish the test for the dynamic model parameters of the wind power plant. The specific wiring of the wind power plant is as follows: Accessing the voltage and current of the high voltage side and low voltage side of a main transformer to a main transformer room of the wind power plant; accessing the voltage and current of each feeder line to a feeder line room of the wind power plant; selecting at least one wind turbine generator from the wind power plant, and accessing the voltage, current and pitch angles of generator terminals and the voltage and current of the alternating/direct current side of the transducer. In the step 104, disturbing operations such as inputting/tripping, voltage/given reactive value step, given power factor value step etc. are applied to reactive-load compensation equipment in the wind power plant, for instance SVC, SVG, capacitor bank and the like. Finally, what shall be explained is that the above-mentioned is only the preferred embodiment of the present invention but not used for limiting the present invention, although said embodiment explains the present invention in detail, those skilled in this field still can modify the technical solution in aforesaid embodiment or equivalently replace some technical characteristics. Any modification, equivalent replacement, improvements and the like in the spirit and principle of the present invention should be included in the scope of the present invention."
+}

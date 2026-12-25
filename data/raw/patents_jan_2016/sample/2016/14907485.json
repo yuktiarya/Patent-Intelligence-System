@@ -1,0 +1,84 @@
+{
+    "application_number": "14907485",
+    "publication_number": "US20160176680A1-20160623",
+    "title": "SAFETY CHAIN FOR PALLETS FOR CONVEYORS USED TO TRANSPORT PEOPLE AND GOODS",
+    "decision": "ACCEPTED",
+    "date_produced": "20160608",
+    "date_published": "20160623",
+    "main_cpc_label": "B66B2112",
+    "cpc_labels": [
+        "B66B2112",
+        "B66B23024"
+    ],
+    "main_ipcr_label": "B66B2112",
+    "ipcr_labels": [
+        "B66B2112",
+        "B66B2302"
+    ],
+    "patent_number": "9994427",
+    "filing_date": "20160125",
+    "patent_issue_date": "20180612",
+    "abandon_date": "",
+    "uspc_class": "198",
+    "uspc_subclass": "334000",
+    "examiner_id": "57588.0",
+    "examiner_name_last": "RUSHIN",
+    "examiner_name_first": "LESTER III",
+    "examiner_name_middle": "",
+    "inventor_list": [
+        {
+            "inventor_name_last": "GONZALEZ ALEMANY",
+            "inventor_name_first": "Miguel Angel",
+            "inventor_city": "Oviedo",
+            "inventor_state": "",
+            "inventor_country": "ES"
+        },
+        {
+            "inventor_name_last": "GONZALEZ PANTIGA",
+            "inventor_name_first": "Juan Domingo",
+            "inventor_city": "Gijon",
+            "inventor_state": "",
+            "inventor_country": "ES"
+        },
+        {
+            "inventor_name_last": "MENDIOLAGOITIA JULIANA",
+            "inventor_name_first": "Jos\u00e9",
+            "inventor_city": "Gijon",
+            "inventor_state": "",
+            "inventor_country": "ES"
+        },
+        {
+            "inventor_name_last": "PALOMERO COCHO",
+            "inventor_name_first": "Francisco",
+            "inventor_city": "Gijon",
+            "inventor_state": "",
+            "inventor_country": "ES"
+        },
+        {
+            "inventor_name_last": "CASTA\u00d1O LANTERO",
+            "inventor_name_first": "Aurelio",
+            "inventor_city": "Langreo",
+            "inventor_state": "",
+            "inventor_country": "ES"
+        },
+        {
+            "inventor_name_last": "MORAN GARCIA",
+            "inventor_name_first": "Eduardo",
+            "inventor_city": "Gijon",
+            "inventor_state": "",
+            "inventor_country": "ES"
+        },
+        {
+            "inventor_name_last": "ROS ZUAZUA",
+            "inventor_name_first": "Pedro",
+            "inventor_city": "Oviedo",
+            "inventor_state": "",
+            "inventor_country": "ES"
+        }
+    ],
+    "abstract": "A safety chain for conveyor pallets may comprise bent links arranged in alternating fashion with straight links. Each of the bent links may have two ends with a wheel disposed at each end. Each consecutive bent link and straight link may be joined at an articulation point. The safety chain may also comprise arms extending from each articulation point, wherein a conveyor pallet may be coupled to each arm. Further, roller guides that follow a trajectory of the safety chain may be arranged on one of two sides of the safety chain. The roller guides may rotate the wheels of the bent links. The articulation points enable rotation and position change of the bent links and the straight links so as to increase or decrease a distance between consecutive conveyor pallets according to a change of speed of a conveyor.",
+    "claims": "1-3. (canceled) 4. A safety chain for conveyor pallets for transporting at least one of people or goods along a trajectory, the safety chain comprising: a plurality of bent links, with each of the plurality of bent links having two ends and a wheel disposed at each of the two ends; a plurality of straight links positioned in alternating fashion with the plurality of bent links along the trajectory of the safety chain, wherein the plurality of bent links are joined to the plurality of straight links at articulation points; an arm extending from each of the articulation points, with each arm coupled to a conveyor pallet; and roller guides positioned at one of two sides of the safety chain, wherein the roller guides follow the trajectory of the safety chain, wherein the roller guides are configured to rotate the wheels disposed at the ends of the plurality of bent links, wherein the articulation points enable rotation and position change of the plurality of bent links and the plurality of straight links for increasing or decreasing a distance between consecutive conveyor pallets according to a change in speed of a conveyor comprised of the conveyor pallets, wherein depending on a position of each of the plurality of bent links the wheel at one of the ends of each of the plurality of bent links is disposed in or along one of the corresponding roller guides. 5. The safety chain of claim 4 further comprising a drive cart disposed at each of the articulation points, wherein each of the drive carts is fixed to the safety chain, wherein the drive carts are pulled by linear motors and move along a length of a drive guide that follows the trajectory of the safety chain, wherein the drive carts pull the conveyor pallets. 6. The safety chain of claim 5 further comprising a pilot wheel that is coplanar with the safety chain for driving the plurality of bent links, the plurality of straight links, the arms, and the conveyor pallets. 7. The safety chain of claim 5 wherein the roller guides are positioned at only one of the two sides of the safety chain along a majority of a length of the trajectory of the safety chain. 8. The safety chain of claim 4 further comprising a pilot wheel that is coplanar with the safety chain for driving the plurality of bent links, the plurality of straight links, the arms, and the conveyor pallets. 9. The safety chain of claim 8 wherein the roller guides are positioned at only one of the two sides of the safety chain along a majority of a length of the trajectory of the safety chain. 10. The safety chain of claim 4 wherein the roller guides are positioned at only one of the two sides of the safety chain along a majority of the trajectory of the safety chain. 11. The safety chain of claim 4 wherein each of the arms is coupled to at least one of a bent link or a straight link.",
+    "background": "<SOH> BACKGROUND OF THE INVENTION <EOH>Currently, aisles that enable the distance between pallets and different degrees of overlap between the same to be varied exist, such as the one described in U.S. Pat. No. 3,939,3959, wherein each pallet has a number of trackers that by means of a chain or cable mechanism, copy a certain trajectory in the acceleration and deceleration areas, thus enabling the relative movement of the pallets. Additionally, other means for varying the distance between pallets exist, such as the one described in document ES2289955B1. In this case, a variable acceleration pitch screw is used, which varies the relative position of the pallets in the transition area between the low speed loading area and the high speed central area and in the same way, a variable deceleration pitch screw for reducing the speed between the maximum speed central area and the unloading area, which is low speed. These aisles described in the state of the art enable the same to operate with changes in speed, increasing and decreasing the distance between pallets Nevertheless, they need very complex speed variation mechanisms, which complicate and raise the manufacture and maintenance costs of the aisles. Therefore, a system that would succeed in efficiently enabling an increase and decrease in the distance between pallets and the overlap between them, according to the change in the speed of the aisle was desirable, thus avoiding the existing inconveniences in previous systems of the state of the art.",
+    "summary": "",
+    "full_description": "TECHNICAL FIELD OF THE INVENTION The present invention pertains to the technical field of platforms and aisles for transporting people and goods, specifically to aisles that consist of belts formed by pallets, pertaining more specifically to those systems that enable the distance between pallets and different degrees of overlap thereof to be varied, which is necessary in order to vary speed along the length of the aisle's journey. The object of the present invention is a safety chain for aisle pallets for transporting people and goods formed by bent and straight links, which are articulated to one another, in such as way that it is possible to rotate and change the position of the pallets joined to the same, in order to increase and decrease the distance between said pallets and the overlap thereof, according to the change in the speed of the aisle. BACKGROUND OF THE INVENTION Currently, aisles that enable the distance between pallets and different degrees of overlap between the same to be varied exist, such as the one described in U.S. Pat. No. 3,939,3959, wherein each pallet has a number of trackers that by means of a chain or cable mechanism, copy a certain trajectory in the acceleration and deceleration areas, thus enabling the relative movement of the pallets. Additionally, other means for varying the distance between pallets exist, such as the one described in document ES2289955B1. In this case, a variable acceleration pitch screw is used, which varies the relative position of the pallets in the transition area between the low speed loading area and the high speed central area and in the same way, a variable deceleration pitch screw for reducing the speed between the maximum speed central area and the unloading area, which is low speed. These aisles described in the state of the art enable the same to operate with changes in speed, increasing and decreasing the distance between pallets Nevertheless, they need very complex speed variation mechanisms, which complicate and raise the manufacture and maintenance costs of the aisles. Therefore, a system that would succeed in efficiently enabling an increase and decrease in the distance between pallets and the overlap between them, according to the change in the speed of the aisle was desirable, thus avoiding the existing inconveniences in previous systems of the state of the art. DESCRIPTION OF THE INVENTION The present invention resolves the problems existing in the state of the art by means of a safety chain for aisle pallets, for transporting people and goods. In this way, the complex mechanisms for varying the speed of aisles described in the state of the art are removed and replaced with a simpler mechanism and a much smaller number of components, such as said safety chain. This safety chain is formed by bent and straight links. The bent links have a wheel arranged at each end thereof. The bent and straight links are arranged alternately with one another, i.e. one bent, one straight, one bent, one straight, etc. and each consecutive bent and straight link are joined by an articulation point. Moreover, an aisle pallet is joined to each one of the articulation points by means of an arm. There are roller guides arranged on one of the two sides of the chain. These roller guides make the same trajectory as the chain and are configured for the wheels at the ends of the bent links to rotate. This chain configuration means the articulation point enables the rotation and position change of the bent and straight links, in order to thus be able to increase and decrease the distance between the consecutive aisle pallets and the overlap thereof, according to the change in the speed of the aisle. Depending on the position of these links and particularly of the bent ones, the wheel of one of the two ends of each bent link is arranged in the corresponding roller guide thereof. In accordance with a preferred embodiment of the invention, a drive cart is fixed to the chain at each articulation point. These drive carts are moved along the length of a drive guide, pulled by linear motors. In this way, the drive carts in turn pull the aisle pallets. Particularly, provided that the chain is fully stretched out, i.e. when the distance between the pallets is at its greatest and there is no overlap between them, said chain may in turn be driven by a pilot wheel coplanar with the same, as an alternative actuating system to the linear motors. If the chain were not completely stretched out and were bent upon being pulled by the actuating wheel, no push would be generated on the pallets, which means that an appropriate movement would not be generated in the chain. The safety chain object of the present invention may be used both in acceleration aisles in which the turnaround is carried out vertically and in those in which the turnaround is carried out horizontally. DESCRIPTION OF THE DRAWINGS In order to facilitate understanding of the invention, an embodiment of the invention that refers to a series of figures is described below by way of illustrative but non-limiting example. FIG. 1 is a perspective view of the chain, object of the present invention, arranged in an aisle, with the links thereof positioned for a maximum distance between pallets or minimum overlap between the same. FIG. 2 is a plan view of the chain and arrangement thereof shown in FIG. 1. FIG. 3 is a profile view of the chain and arrangement thereof shown in FIGS. 1 and 2. FIG. 4 is a perspective view of a chain, object of the present invention, arranged in an aisle, in the event of the same being actuated by a sprocket. FIG. 5 is a plan view of one embodiment of the chain, object of the present invention. FIG. 6 is a detailed view of the links of the chain of the present invention and the join thereof at the articulation point. FIG. 7 shows a chain, object of the present invention, of the variety shown in FIG. 4, which includes a pilot wheel thereof. The following set of elements is referred to in these figures: 1. safety chain 2. bent links of the safety chain 3. straight links of the safety chain 4. articulation point between bent links and straight links 5. end wheels of the bent links 6. aisle pallets 7. connecting arm for connecting the pallet to the articulation point of the links 8. roller guides 9. pilot wheel 10. drive cart DESCRIPTION OF PREFERRED EMBODIMENTS OF THE INVENTION The object of the present invention is a safety chain 1 for aisle pallets 6 for transporting people and goods. As seen in the figures, the invention is formed by a plurality of bent links 2, which in turn comprise a wheel 5 at each one of the ends thereof and by a plurality of straight links 3. The arrangement of the links is such that the bent links 2 and the straight links 3 are alternated with one another and each consecutive bent link 2 and straight link 3 are joined by an articulation point 4. An aisle pallet 6 is joined by means of an arm 7 to each one of these articulation points 4. Additionally, there are roller guides 8 that are arranged on one of the two sides of the chain 1. These roller guides 8 make the same trajectory as the one made by the chain 1 and are configured to rotate the wheels 5 on the ends of the bent links 2. Therefore, the articulation point 4 enables the rotation and position change of the bent links 2 and straight links 3, in order to achieve an increase and decrease in the distance and the overlap distance between the consecutive aisle pallets 6, according to the change in the speed of the aisle. Depending on the position of the bent links 2, the wheel 5 of one of the two ends of each one of the same is arranged in the corresponding roller guide 8 thereof. A drive cart 10 is preferably fixed at each articulation point 4 of the chain 1. These drive carts 10 are pulled by linear motors and move along the length of a drive guide, which make an independent trajectory to that made by the chain 1. In this way, said drive carts 10 in turn pull the aisle pallets 6. Particularly, the trajectory of the drive guide may be the same as the one made by the chain 1. In accordance with a particular embodiment of the invention, the chain 1 may additionally be driven in turn by a pilot wheel 9 that is coplanar with said chain 1. After having explained the invention clearly, it should be noted that the details of the particular embodiments previously described may amended, provided that this does not alter the fundamental principle and essence of the invention."
+}

@@ -1,0 +1,56 @@
+{
+    "application_number": "15006407",
+    "publication_number": "US20160381466A1-20161229",
+    "title": "MEMS Microphone",
+    "decision": "ACCEPTED",
+    "date_produced": "20161214",
+    "date_published": "20161229",
+    "main_cpc_label": "H04R1904",
+    "cpc_labels": [
+        "H04R1904",
+        "B81B702",
+        "H04R19005",
+        "B81B22010257",
+        "B81B220707",
+        "B81B2207015",
+        "B81B22030315",
+        "H04R249911"
+    ],
+    "main_ipcr_label": "H04R1904",
+    "ipcr_labels": [
+        "H04R1904",
+        "H04R1900",
+        "B81B702"
+    ],
+    "patent_number": "9807517",
+    "filing_date": "20160126",
+    "patent_issue_date": "20171031",
+    "abandon_date": "",
+    "uspc_class": "381",
+    "uspc_subclass": "365000",
+    "examiner_id": "64952.0",
+    "examiner_name_last": "KAUFMAN",
+    "examiner_name_first": "JOSHUA",
+    "examiner_name_middle": "",
+    "inventor_list": [
+        {
+            "inventor_name_last": "Chen",
+            "inventor_name_first": "Hu",
+            "inventor_city": "Shenzhen",
+            "inventor_state": "",
+            "inventor_country": "CN"
+        },
+        {
+            "inventor_name_last": "Wang",
+            "inventor_name_first": "Kai",
+            "inventor_city": "Shenzhen",
+            "inventor_state": "",
+            "inventor_country": "CN"
+        }
+    ],
+    "abstract": "A MEMS microphone is disclosed in the present disclosure. The MEMS microphone includes a first circuit board; a second circuit board keeping a distance from the first circuit board; a frame located between the first circuit board and the second circuit board for forming a cavity cooperatively with the first circuit board and the second circuit board, the frame including a plated-through-hole; an ASIC chip located in the cavity; and an MEMS chip having a back cavity. The first circuit board is electrically connected with the second circuit board by the plated-through-hole. The frame includes a conductive layer and an insulating layer, and the conductive layer is located between an inner surface of the frame and the insulating layer.",
+    "claims": "1. A MEMS microphone, comprising: a first circuit board; a second circuit board keeping a distance from the first circuit board; a frame located between the first circuit board and the second circuit board for forming a cavity cooperatively with the first circuit board and the second circuit board, the frame including a plated-through-hole; an ASIC chip located in the cavity; and an MEMS chip having a back cavity; wherein the first circuit board is electrically connected with the second circuit board by the plated-through-hole, the frame includes a conductive layer and an insulating layer, the conductive layer is located between an inner surface of the frame and the insulating layer. 2. The MEMS microphone as described in claim 1, wherein the first circuit board includes a sound access hole. 3. The MEMS microphone as described in claim 2, wherein the MEMS chip is located on the first circuit board, and the back cavity of the MEMS chip is connected with the sound access hole. 4. The MEMS microphone as described in claim 1, wherein the second circuit board is provided with a soldering pad for connecting external electric circuit. 5. The MEMS microphone as described in claim 4, wherein the soldering pad includes a first soldering pad as differential signal output terminal, and a second soldering pad for differential signal output terminal, and a third soldering pad connected for connecting with power supply. 6. The MEMS microphone as described in claim 4, wherein the first circuit board and the second circuit board are provided with a conductive path, via which the ASIC chip is connected with the soldering pad electrically. 7. The MEMS microphone as described in claim 6 further including a binding gold wire for electrically connecting the ASIC chip and the MEMS chip, the binding gold wire is connected electrically with the conductive path.",
+    "background": "<SOH> FIELD OF THE INVENTION <EOH>The present disclosure relates to microphones, more particularly to a MEMS microphone.",
+    "summary": "<SOH> BRIEF DESCRIPTION OF THE DRAWINGS <EOH>Many aspects of the embodiment can be better understood with reference to the following drawings. The components in the drawings are not necessarily drawn to scale, the emphasis instead being placed upon clearly illustrating the principles of the present disclosure. Moreover, in the drawings, like reference numerals designate corresponding parts throughout the several views. FIG. 1 is cross-sectional view of a MEMS microphone in accordance with an exemplary embodiment of the present disclosure. FIG. 2 is a top view of the MEMS microphone in FIG. 1 . detailed-description description=\"Detailed Description\" end=\"lead\"?",
+    "full_description": "FIELD OF THE INVENTION The present disclosure relates to microphones, more particularly to a MEMS microphone. DESCRIPTION OF RELATED ART With the development of wireless communication technology, there are more and more mobile phone users in the world. The mobile phone users are no longer satisfied by the calling function of mobile phone, but require high quality call results. Especially in current development of mobile multimedia technology, mobile phone call quality is more important. The microphone of mobile phone is a voice pickup device in the mobile phone and its design will have a direct effect on call quality. The microphone with more popularity and better performance at present is MEMS (Micro-Electro-Mechanical-Systems) microphone. A typical MEMS microphone includes a housing, a circuit board engaging with the housing to form a cavity, a MEMS chip and an ASIC chip received in the cavity. A sound access hole and a soldering pad are both installed on the housing or the circuit board. When the product is designed, the sound access mode is too simple. The smart devices at present are provided generally with various of sound access modes, so these sound access modes can be matched for removing noise and sound directing. Therefore, it is necessary to provide a novel MEMS microphone to solve the problems above. BRIEF DESCRIPTION OF THE DRAWINGS Many aspects of the embodiment can be better understood with reference to the following drawings. The components in the drawings are not necessarily drawn to scale, the emphasis instead being placed upon clearly illustrating the principles of the present disclosure. Moreover, in the drawings, like reference numerals designate corresponding parts throughout the several views. FIG. 1 is cross-sectional view of a MEMS microphone in accordance with an exemplary embodiment of the present disclosure. FIG. 2 is a top view of the MEMS microphone in FIG. 1. DETAILED DESCRIPTION OF THE EXEMPLARY EMBODIMENT The present invention will hereinafter be described in detail with reference to an exemplary embodiment. To make the technical problems to be solved, technical solutions and beneficial effects of present disclosure more apparent, the present disclosure is described in further detail together with the figures and the embodiment. It should be understood the specific embodiment described hereby is only to explain this disclosure, not intended to limit this disclosure. As shown in FIG. 1, a MEMS microphone in accordance with an exemplary embodiment of the present disclosure includes a first circuit board 11, a second circuit board 12 keeping a distance from the first circuit board 11, a frame 13 located between the first circuit board 11 and the second circuit board 12 and forming a cavity 10 cooperatively with the first circuit board 11 and the second circuit board 12, an ASIC (Application Specific Integrated Circuits) chip 22 located in the cavity 10, and a MEMS chip 21 provided with a back cavity 210. The first circuit board 11 is provided with a sound access hole 110. The second circuit board 12 is provided with a soldering pad 30 for connecting external electric circuit, which makes the sound access hole 110 and the soldering pad 30 locate at different surfaces, and realizes different acoustic functions of the product, and thereby increases the performance of the product. The soldering pad 30 includes a first soldering pad 31 as a differential signal output terminal, a second soldering pad 32 for differential signal output terminal as well as a third soldering pad 33 connected to power supply. This structure by means of differential signal processing improves the signal-to-noise ratio of the microphone. In addition, the MEMS chip 21 and the ASIC chip 22 are located on the first circuit board 11. The back cavity 210 of MEMS chip 21 is communicated with the sound access hole 110. Alternatively, the MEMS chip and the ASIC chip can also be placed on the second circuit board, or either MEMS chip or ASIC chip is located on the first circuit board, and another is placed on the second circuit board. The MEMS chip 21 and the ASIC chip 22 are electrically connected to each other by a gold wire 20, and connected to the circuit board by a binding gold wire 20. The frame 13 is provided with a plated-through-hole 130. The first circuit board 11 is connected electrically with the second circuit board 12 by the plated-through-hole 130. Specifically, the first circuit board 11 and the second circuit board 12 are provided with a conductive path 101. The binding gold wire 20 is connected electrically with the conductive path 101, and connected electrically with the conductive path 101 on the second circuit board 12 by the plated-through hole 130. The conductive path 101 on the second circuit board 12 is connected electrically with the soldering pad 30, so that the MEMS chip 21 and the ASIC chip 22 can be connected electrically to external circuit. In this embodiment, an inner surface of the frame 13 is provided with a conductive layer 40 and an insulating layer 50. The conductive layer 40 is located between the inner surface and the insulating layer 50 of the frame 13. The conductive layer 40 can not only connect electrically the first circuit board 11 and the second circuit board 12, but also shield overall the product and improve the product's ability against RF interference. The insulating layer 50 is made of insulating material coated on the inner surface of the frame to prevent solder reflow. The insulating material is coated evenly on the inner surface of the frame in electrophoresis process. The internal short-circuit of MEMS microphone can be prevented, and the soldering tin or other impurities can be prevented also from entering the product inside during reflow soldering. It is to be understood, however, that even though numerous characteristics and advantages of the present embodiment have been set forth in the foregoing description, together with details of the structures and functions of the embodiment, the disclosure is illustrative only, and changes may be made in detail, especially in matters of shape, size, and arrangement of parts within the principles of the invention to the full extent indicated by the broad general meaning of the terms in which the appended claims are expressed."
+}

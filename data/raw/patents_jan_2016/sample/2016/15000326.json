@@ -1,0 +1,47 @@
+{
+    "application_number": "15000326",
+    "publication_number": "US20160336126A1-20161117",
+    "title": "POLYESTER SWITCH OF FLEXIBLE CIRCUIT BOARD FOR KEYBOARD",
+    "decision": "REJECTED",
+    "date_produced": "20161102",
+    "date_published": "20161117",
+    "main_cpc_label": "H01H13704",
+    "cpc_labels": [
+        "H01H13704"
+    ],
+    "main_ipcr_label": "H01H13704",
+    "ipcr_labels": [
+        "H01H13704"
+    ],
+    "patent_number": "None",
+    "filing_date": "20160119",
+    "patent_issue_date": "",
+    "abandon_date": "20170919",
+    "uspc_class": "200",
+    "uspc_subclass": "00500A",
+    "examiner_id": "62947.0",
+    "examiner_name_last": "FIGUEROA",
+    "examiner_name_first": "FELIX",
+    "examiner_name_middle": "",
+    "inventor_list": [
+        {
+            "inventor_name_last": "Zou",
+            "inventor_name_first": "Weimin",
+            "inventor_city": "Yangzhou City",
+            "inventor_state": "",
+            "inventor_country": "CN"
+        },
+        {
+            "inventor_name_last": "Guan",
+            "inventor_name_first": "Guozhi",
+            "inventor_city": "Yangzhou City",
+            "inventor_state": "",
+            "inventor_country": "CN"
+        }
+    ],
+    "abstract": "A polyester thin-film switch of a flexible circuit board for a keyboard includes an upper layer polyester thin film, a middle layer and a lower layer polyester thin film, wherein the upper layer polyester thin film and the lower layer polyester thin film are plated with a matching printed circuit formed by copper wires with the width of 0.1 mm to 0.2 mm, the middle layer is an insulating layer, and the insulating layer is opened with a spacer hole for a key to pass through.",
+    "claims": "1. A polyester thin-film switch of a flexible circuit board for a keyboard, comprising an upper layer polyester thin film, a middle layer and a lower layer polyester thin film, wherein the upper layer polyester thin film and the lower layer polyester thin film are plated with a matching printed circuit formed by copper wires with the width of 0.1 mm to 0.2 mm, the middle layer is an insulating layer, and the insulating layer is opened with a spacer hole for a key to pass through. 2. The polyester switch of the flexible circuit board for the keyboard according to claim 1, wherein glue is bonded between the upper layer polyester thin film, the middle layer and the lower layer polyester thin film. 3. The polyester thin-film switch of the flexible circuit board for the keyboard according to claim 1, wherein the printed circuit does not have a jumper wire.",
+    "background": "<SOH> BACKGROUND <EOH>A polyester thin-film switch of the existing notebook computer keyboard prints a silver wire on an upper layer polyester thin film and a lower layer polyester thin film, the middle is spaced with a middle layer, and the key is pressed to conduct. Due to the design limit of the keyboard, the printing processes on the polyester thin film are more (UV, jumper wire and the like). Not only the production cost is higher, but also the manufacturing yield is low, so the process of printing silver wire on the polyester thin-film needs to be changed.",
+    "summary": "<SOH> SUMMARY <EOH>Invention Object: aiming at the above-mentioned existing problems and shortages, the disclosure provides a polyester thin-film switch of a flexible circuit board for a keyboard, solving the difficulties of the polyester thin-film switch in the current industry that needs more processes and has complicated technology and low manufacturing yield, and saving the processes and a large number of auxiliary materials to reduce the manufacturing cost and improve the yield. Technical Scheme: in order to achieve the abovementioned invention object, the disclosure adopts the technical scheme as follows: a polyester thin-film switch of a flexible circuit board for a keyboard includes an upper layer polyester thin film, a middle layer and a lower layer polyester thin film, wherein the upper layer polyester thin film and the lower layer polyester thin film are plated with a matching printed circuit formed by copper wires with the width of 0.1 mm to 0.2 mm, the middle layer is an insulating layer, and the insulating layer is opened with a spacer hole for a key to pass through. Preferably, glue is bonded between the upper layer polyester thin film, the middle layer and the lower layer polyester thin film. Preferably, the printed circuit does not have a jumper wire. Beneficial effect: compared to the prior art, there are the following advantages: a brand-new design concept is adopted, plated copper with a thinner wire is used for replacing a silver wire in the current industry, so that the design routing is not limited by a keyboard mechanism any more, and surplus processes are not needed for connecting a circuit. The technological process is simplified, the badness of the production process is reduced, and the design and production cost is saved.",
+    "full_description": "TECHNICAL FIELD The disclosure mainly relates to the field of a notebook computer, and more particular to the improvement of the structure of a polyester film switch in the notebook computer. BACKGROUND A polyester thin-film switch of the existing notebook computer keyboard prints a silver wire on an upper layer polyester thin film and a lower layer polyester thin film, the middle is spaced with a middle layer, and the key is pressed to conduct. Due to the design limit of the keyboard, the printing processes on the polyester thin film are more (UV, jumper wire and the like). Not only the production cost is higher, but also the manufacturing yield is low, so the process of printing silver wire on the polyester thin-film needs to be changed. SUMMARY Invention Object: aiming at the above-mentioned existing problems and shortages, the disclosure provides a polyester thin-film switch of a flexible circuit board for a keyboard, solving the difficulties of the polyester thin-film switch in the current industry that needs more processes and has complicated technology and low manufacturing yield, and saving the processes and a large number of auxiliary materials to reduce the manufacturing cost and improve the yield. Technical Scheme: in order to achieve the abovementioned invention object, the disclosure adopts the technical scheme as follows: a polyester thin-film switch of a flexible circuit board for a keyboard includes an upper layer polyester thin film, a middle layer and a lower layer polyester thin film, wherein the upper layer polyester thin film and the lower layer polyester thin film are plated with a matching printed circuit formed by copper wires with the width of 0.1 mm to 0.2 mm, the middle layer is an insulating layer, and the insulating layer is opened with a spacer hole for a key to pass through. Preferably, glue is bonded between the upper layer polyester thin film, the middle layer and the lower layer polyester thin film. Preferably, the printed circuit does not have a jumper wire. Beneficial effect: compared to the prior art, there are the following advantages: a brand-new design concept is adopted, plated copper with a thinner wire is used for replacing a silver wire in the current industry, so that the design routing is not limited by a keyboard mechanism any more, and surplus processes are not needed for connecting a circuit. The technological process is simplified, the badness of the production process is reduced, and the design and production cost is saved. BRIEF DESCRIPTION OF THE DRAWINGS FIG. 1 is a schematic structural diagram of the utility model. In the drawings there is, an upper layer polyester thin film 1, a middle layer 2, a lower layer polyester thin film 3, and glue 4. DESCRIPTION OF THE PREFERRED EMBODIMENTS The invention will be illustrated hereinafter with reference to the drawings and the specific embodiments. It should be understood that these embodiments are only used for describing an embodiment of the invention but not limiting the scope of the invention. The modifications in various equivalent forms by those skilled in the art after reading the description below shall pertain to the scope limited by the claims of the application. As shown in FIG. 1, a polyester thin-film switch of a flexible circuit board for a keyboard includes an upper layer polyester thin film, a middle layer and a lower layer polyester thin film, wherein the upper layer polyester thin film and the lower layer polyester thin film are plated with copper on the surface, and then are performed with layout corrosion so that the width of the copper metal wire is about 0.1 mm, and then reprinted with a carbon layer to form a circuit, and at last printed with glue; and the three layers are bonded together to form a flexible circuit board. A brand-new design concept is adopted, plated copper with a thinner wire is used for replacing a silver wire in the current industry, so that the design routing is not limited by a keyboard mechanism any more, and surplus processes are not needed for connecting a circuit. The technological process is simplified, the badness of the production process is reduced, and the design and production cost is saved."
+}

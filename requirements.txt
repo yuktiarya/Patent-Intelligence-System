@@ -1,0 +1,19 @@
+#will contain all Python libraries required by our project
+
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+nltk
+spacy
+jupyter
+ipykernel
+fastapi
+uvicorn
+streamlit
+sqlalchemy
+psycopg2-binary
+python-dotenv
+joblib
+pyarrow

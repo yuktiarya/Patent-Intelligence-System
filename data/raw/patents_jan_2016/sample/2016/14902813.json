@@ -1,0 +1,78 @@
+{
+    "application_number": "14902813",
+    "publication_number": "US20160183383A1-20160623",
+    "title": "Method for Contacting and Rewiring an Electronic Component Embedded into a Printed Circuit Board",
+    "decision": "PENDING",
+    "date_produced": "20160608",
+    "date_published": "20160623",
+    "main_cpc_label": "H05K332",
+    "cpc_labels": [
+        "H05K332",
+        "H05K10298",
+        "H05K1185",
+        "H05K109",
+        "H05K34697",
+        "H05K30026"
+    ],
+    "main_ipcr_label": "H05K332",
+    "ipcr_labels": [
+        "H05K332",
+        "H05K300",
+        "H05K109",
+        "H05K346",
+        "H05K102",
+        "H05K118"
+    ],
+    "patent_number": "None",
+    "filing_date": "20160104",
+    "patent_issue_date": "",
+    "abandon_date": "",
+    "uspc_class": "205",
+    "uspc_subclass": "118000",
+    "examiner_id": "96672.0",
+    "examiner_name_last": "RUFO",
+    "examiner_name_first": "LOUIS",
+    "examiner_name_middle": "",
+    "inventor_list": [
+        {
+            "inventor_name_last": "Schrittwieser",
+            "inventor_name_first": "Wolfgang",
+            "inventor_city": "Kapfenberg",
+            "inventor_state": "",
+            "inventor_country": "AT"
+        },
+        {
+            "inventor_name_last": "Morianz",
+            "inventor_name_first": "Mike",
+            "inventor_city": "Graz",
+            "inventor_state": "",
+            "inventor_country": "AT"
+        },
+        {
+            "inventor_name_last": "Kasper",
+            "inventor_name_first": "Alexander",
+            "inventor_city": "Graz",
+            "inventor_state": "",
+            "inventor_country": "AT"
+        },
+        {
+            "inventor_name_last": "Preiner",
+            "inventor_name_first": "Erich",
+            "inventor_city": "St. Michael",
+            "inventor_state": "",
+            "inventor_country": "AT"
+        },
+        {
+            "inventor_name_last": "Krivec",
+            "inventor_name_first": "Thomas",
+            "inventor_city": "Zeltweg",
+            "inventor_state": "",
+            "inventor_country": "AT"
+        }
+    ],
+    "abstract": "A method for contacting and rewiring an electronic component embedded in a PCB in the following manner is disclosed. A first permanent resist layer is applied to one contact side of the PCB. The first permanent resist layer is structured to produce exposures in the area of contacts of the electronic component. A second permanent resist layer is applied onto the structured first permanent resist layer. The second permanent resist layer is structured to expose the exposures in the area of the contacts and to produce exposures in line with the desired conductor tracks. The exposures are chemically coated with copper the copper is electric-plated to the exposures. Excess copper in the areas between the exposures is removed.",
+    "claims": "1. Method for contacting and rewiring an electronic component embedded in a PCB characterized by the following steps: Application of a first permanent resist layer to one contact side of the PCB, Structuring the first permanent resist layer to produce exposures in the area of contacts of the electronic component, Application of a second permanent resist layer onto the structured first permanent resist layer, Structuring the second permanent resist layer to expose the exposures in the area of the contacts and to produce exposures in line with the desired conductor tracks, Chemical coating of the exposures with copper, Electric-plating of the exposures with copper, Removing excess copper in the areas between the exposures. 2. Method as per claim 1 characterized by the fact that the step of applying a second permanent resist layer also covers the application of a permanent resist layer on the opposite side of the contact side of the PCB. 3. Method as per claim 1 characterized by the fact the structuring of the permanent resist layers covers the exposure of the permanent resist layers with a laser. 4. PCB obtainable from the method of claim 1.",
+    "background": "",
+    "summary": "",
+    "full_description": "The invention concerns a method for connecting and rewiring an electronic component embedded in a PCB as well as a corresponding PCB. With PCBs for the assembly and electrical connection of semiconductor elements, the tendency is more and more towards miniaturization, whereby the semiconductor elements are increasingly integrated into the PCB saving space and not fixed onto the surface of them. The semiconductor elements are hereby embedded in the electrically insulating PCB material\u2014usually a prepeg material such as FR4 material\u2014in such a way that the entire volume of the semiconductor element is secured in the cross section of the PCB and merely the contacts or connections of the semiconductor element are exposed on the contact side of the PCB mainly planar on the surface of the PCB. This makes them accessible for the wiring of the semiconductor element through the conductor tracks formed from an electrically conducive material such as copper or aluminium on the PCB. Such PCBs with integrated semiconductor elements mostly reveal a large number of layers that are alternatingly electrically insulated and for the formation of conductor tracks that are laminated in a sequential process on top of each other so that the embedded semiconductor elements are usually covered by such layers before being connected. According to the known methods from the best available technology, such covered contacts or connections of the semiconductor elements are exposed by way of a laser cutting method where a laser beam cuts the layers made from insulating material from the surface of the PCB covering the contacts or connections of the semiconductor element down to the metal of the contact whereby the exposed areas are filled with copper or another electrical conductor, in order to accomplish the contacting. The laser cutting method is, however, unfavorable as the heat produced by the laser can lead to damage to the sensitive semiconductor elements where semiconductor elements and thus PCBs are becoming increasingly smaller. The aim of this invention is thus to state a method as mentioned at the beginning by means of which highly small-scale semiconductor elements and accordingly dimensioned PCBs can be provided with precise contacting and wiring of the semiconductor elements on the PCB, whereby an excessive impact of heat on the PCB and thus related damage to the semiconductor element are to be avoided. This problem is solved by a method that is characterized by way of this invention in the following steps: Application of a first permanent resist layer to one contact side of the PCB, Structuring of the first permanent resist layer to produce exposures around the contacts of the electronic component Application of at least one second permanent resist layer onto the structured first permanent resist layer Structuring of the second permanent resist layer to produce exposures around the contacts and to produce exposures according to the desired conductor tracks. Chemical coating of the exposures with copper Electrical plating of the exposures with copper Removal of excess copper around the exposures. With the method according to this invention, the intention is thus to form the exposures for the contacting and wiring of the semiconductor elements in layers of permanent resist instead of with conventional insulating layers of prepeg material such as FR4, so that it is not necessary to remove the layers covering the contacts or connections of the semiconductor elements by way of laser cutting, but merely structuring the permanent resist layer by way of exposing, developing and removing or stripping the areas formed. The photoresist or permanent resist thus remains hereby in the non-structured areas on the finished PCB and consequently serves as dielectric in those areas of the PCB in which the contacting and wiring or disentangling of the PCB elements occur instead of the conventional prepeg material such as FR4 or polyimide. Due to the fact that the laser cutting method can be foregone, damage to the PCB and the semiconductor element embedded therein can be avoided. In order to make better use of the space on the PCB for the rewiring of electronic components such as semiconductor elements, the invention is preferably further developed to the effect that the step of application of at least one second permanent resist layer in addition covers the application of a permanent resist layer on the side of the PCB opposite the contact side of the PCB. In the following structuring step of the second permanent resist layer, this permanent resist layer is also structured to form conductor tracks also on the side of the PCB opposite to the contact side of the PCB. The result of this favored method is thus a PCB with structured electrically conducive layers on both sides of the PCB, whereby the electrically conducive layers are produced by filling the exposures with permanent resist or photoresist. Conventionally, permanent resist materials are exposed in such a way that the continuous photoresist layer is printed with a lightproof mask, then exposed and subjected to chemical treatment, by means of which and depending on the type of resist, the unexposed or the exposed area remains and the remaining areas are removed. In the case of so-called positive resists, the covered and thus unexposed areas remain whereby in the case of negative resists, the uncovered and thus exposed areas remain. The printing of the mask is thus a relatively complex step. This is the reason why in using a comparatively improved and thus favored method of this invention, it is intended that the structuring of the permanent resist layers covers the exposure of the permanent resist layers. A laser beam corresponding to the desired exposed image is guided over the continuous permanent resist layer so that the application of a photolithographic mask can be foregone. In the following, the invention will be described in more detail in the drawing based on the example presented. In this, FIG. 1a) to 1i) display schematic sectional views of the individual steps of the method according to this invention. To avoid repetitions, the same parts of the PCB are given the same reference numbers in the drawings. FIG. 1a) shows a semiconductor element with number 1. Semiconductor element 1 is taken within the cross-section of the PCB 2. FIG. 1a) shows the PCB prior to a lamination step and it is recognizable that the individual prepeg layers 3 form a recess that contains the semiconductor element 1. In the state in FIG. 1a), the resin of the individual layers has not yet fully spread nor hardened. As with this particular manufacturing method the semiconductor element is not glued into pre-hardened prepeg layers but the resin of the prepeg layers is poured over it, it is necessary to temporarily affix semiconductor element 1 in recess 4 with the help of adhesive band 5 prior to lamination where the prepeg hardens. An additional film is applied for lamination purposes. After lamination of this compound and removing adhesive band 5 as well as film 6, the result is the product as per FIG. 1 b), where prepeg layers 3 flow together into a practically homogenous prepeg layer 3 and harden out afterwards. Semiconductor 1 defines with its exposed contacts 7 a contact side 8 of PCB 2 on which the contacting and wiring of semiconductor 1 takes place. As per the diagram in FIG. 1 c), now a first permanent resist layer 9 is applied to contact side 8 of PCB 2 and structured by way of exposure developing and stripping, whereby exposures 10 are formed, which make contacts 7 accessible for the contacting that follows later (FIG. 1 d)). The exposure can, as described above, be done with a laser. When developing the first permanent resist layer, the remaining photoresist is chemically changed such that after exposing the same material, there is no further development. Subsequently, a second permanent resist layer 11 is applied (FIG. 1 e)), which does indeed at least partially close up exposures 11 formed in the step described above, but predominantly creates the possibility by way of suitable structuring of this fresh second permanent resist layer 11 to create exposures 12 in line with the desired conductor tracks (FIG. 1 f)), whereby it must be emphasized that in the event of the application step of a second permanent resist layer 11 covers the application of a permanent resist layer 11 on the side of PCB 2 opposite contact side 8 of PCB 2. This is followed by the step of chemical treatment with copper of exposures 10 and 12, whereby a thin layer of copper 13 is applied to the permanent resist material and particularly to exposures 10 and 12 (FIG. 1 g). Now exposures 10 and 12 can be electrically plated with copper, whereby a product as displayed in FIG. 1 h) remains intact. Finally, the excess copper in the areas around exposures 10 and 12 must be removed to obtain the finished PCB 2 (FIG. 1 i). Contacting 14 of contacts 7 of the semiconductor element 1 and conductor tracks 15 were developed by the method as per this invention without having heated semiconductor element 1 excessively. It goes without saying that the PCB gained in this way can be subjected to further processing steps without deviating from the spirit of the invention presented herein."
+}

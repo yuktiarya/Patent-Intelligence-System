@@ -1,0 +1,40 @@
+{
+    "application_number": "14998526",
+    "publication_number": "US20160182282A1-20160623",
+    "title": "Mainframe desktop direct",
+    "decision": "REJECTED",
+    "date_produced": "20160608",
+    "date_published": "20160623",
+    "main_cpc_label": "H04L41083",
+    "cpc_labels": [
+        "H04L41083"
+    ],
+    "main_ipcr_label": "H04L1224",
+    "ipcr_labels": [
+        "H04L1224"
+    ],
+    "patent_number": "None",
+    "filing_date": "20160119",
+    "patent_issue_date": "",
+    "abandon_date": "20170914",
+    "uspc_class": "709",
+    "uspc_subclass": "223000",
+    "examiner_id": "58218.0",
+    "examiner_name_last": "ZAND",
+    "examiner_name_first": "DAVOUD",
+    "examiner_name_middle": "",
+    "inventor_list": [
+        {
+            "inventor_name_last": "Moravitz",
+            "inventor_name_first": "Michael Lewis",
+            "inventor_city": "Fairfax",
+            "inventor_state": "VA",
+            "inventor_country": "US"
+        }
+    ],
+    "abstract": "Patent for streamlining, simplifying, and more directly connecting sub-units to mainframe computers to increase computing speeds.",
+    "claims": "1) Builds on Patents for Mainframe Computers with Sub-units (heaters).",
+    "background": "",
+    "summary": "",
+    "full_description": "Mainframe computers have sub-units, sometimes, called heaters, but I believe they are unnecessary and are actually holding back computing speeds. Why store part of the desktop of an individual locally and part in the mainframe memory? In fact, with high-speed cables and increased memory capacity connecting to and in the mainframe the sub-units can be radically simplified. Instead, they could hold only what is needed for portable memory and other plug-ins. The time is now to reinvent mainframe computers without localized memory except for what is needed to plug-in by the individual user, as well as the screen, keyboard, mouse, speakers, etc."
+}

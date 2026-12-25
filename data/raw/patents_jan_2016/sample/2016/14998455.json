@@ -1,0 +1,40 @@
+{
+    "application_number": "14998455",
+    "publication_number": "US20160265483A1-20160915",
+    "title": "Continuous Cude Engine",
+    "decision": "REJECTED",
+    "date_produced": "20160831",
+    "date_published": "20160915",
+    "main_cpc_label": "F02M2601",
+    "cpc_labels": [
+        "F02M2601"
+    ],
+    "main_ipcr_label": "F02M2601",
+    "ipcr_labels": [
+        "F02M2601"
+    ],
+    "patent_number": "None",
+    "filing_date": "20160105",
+    "patent_issue_date": "",
+    "abandon_date": "20170705",
+    "uspc_class": "123",
+    "uspc_subclass": "568110",
+    "examiner_id": "95643.0",
+    "examiner_name_last": "REINBOLD",
+    "examiner_name_first": "SCOTT",
+    "examiner_name_middle": "",
+    "inventor_list": [
+        {
+            "inventor_name_last": "Moravitz",
+            "inventor_name_first": "Michael Lewis",
+            "inventor_city": "Fairfax",
+            "inventor_state": "VA",
+            "inventor_country": "US"
+        }
+    ],
+    "abstract": "An Internal Combustion Engine in which emissions are recycled through a containment system, some petroleum added back to fuel tank through cooling, and impurities filtered out.",
+    "claims": "1) Builds on patents of latest internal combustion engine designs; 2) Vehicle filtration systems; and 3) Carburetors.",
+    "background": "",
+    "summary": "",
+    "full_description": "An internal combustion engine can be engineered to have a containment system with near zero emissions. The containment system would have no exhaust pipe, but would recycle the exhaust. Many impurities could be filtered out from the gasoline powered engine, and then a cooling system could condense gaseous petroleum back to its liquid state. This would probably only be a microscopic amount, but could virtually reduce emissions from gasoline-powered vehicles. The impurities from starting and running the engine can be removed through a more complex filtration system with multiple sections and the filters removed and replaced over time."
+}

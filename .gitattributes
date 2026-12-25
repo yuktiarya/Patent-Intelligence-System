@@ -1,0 +1,2 @@
+data/processed/final_patent_dataset.csv filter=lfs diff=lfs merge=lfs -text
+data/raw/sample-jan-2016.tar.gz filter=lfs diff=lfs merge=lfs -text
