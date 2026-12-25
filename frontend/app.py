@@ -1,6 +1,8 @@
 
 # This file creates the Streamlit dashboard for the Patent Intelligence System.
 
+import os
+
 import requests
 import pandas as pd
 import streamlit as st
@@ -13,7 +15,10 @@ st.set_page_config(
     layout="wide"
 )
 
-API_URL = "http://127.0.0.1:8000"
+API_URL = os.getenv(
+    "BACKEND_URL",
+    "http://127.0.0.1:8000"
+).rstrip("/")
 
 
 # This function sends requests to the FastAPI backend.
